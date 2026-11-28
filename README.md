@@ -4,12 +4,15 @@
 
 <div align="center">
 
-**Songjag (Weita)** · Student Developer · Vietnam 🇻🇳
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Student+Developer+from+Vietnam+%F0%9F%87%BB%F0%9F%87%B3;Learning+Python+%26+Rust;Small+projects%2C+steady+progress)](https://github.com/Songjag)
 
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Songjag)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1002018505601863730)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elysiabot301127@gmail.com)
 [![Website](https://img.shields.io/badge/Website-weita.org-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://weita.org)
+
+![Followers](https://img.shields.io/github/followers/Songjag?style=for-the-badge&logo=github&label=Followers&color=7C3AED)
+[![](https://komarev.com/ghpvc/?username=Songjag&icon=1&color=6&style=for-the-badge)](https://visitcount.itsvg.in)
 
 </div>
 
@@ -58,10 +61,7 @@ me.say_hi()
 
 **Languages**
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+[![Languages](https://skillicons.dev/icons?i=python,rust,c,cpp&theme=dark)](https://skillicons.dev)
 
 **Backend & Database**
 
@@ -71,8 +71,7 @@ me.say_hi()
 
 **Tools**
 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+[![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -95,9 +94,15 @@ me.say_hi()
 
 <div align="center">
 
-[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Vidsight-YouTube-Analysis-Skill&theme=aura&hide_border=false)](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill)
-[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=CustomAiomysql&theme=aura&hide_border=false)](https://github.com/Songjag/CustomAiomysql)
-[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Video-Installer&theme=aura&hide_border=false)](https://github.com/Songjag/Video-Installer)
+<table>
+<tr>
+<td>[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Vidsight-YouTube-Analysis-Skill&theme=aura&hide_border=false)](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill)</td>
+<td>[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=CustomAiomysql&theme=aura&hide_border=false)](https://github.com/Songjag/CustomAiomysql)</td>
+</tr>
+<tr>
+<td colspan="2" align="center">[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Video-Installer&theme=aura&hide_border=false)](https://github.com/Songjag/Video-Installer)</td>
+</tr>
+</table>
 
 </div>
 
@@ -109,15 +114,12 @@ me.say_hi()
 
 <div align="center">
 
-![](https://github-readme-stats.shion.dev/api?username=Songjag&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Songjag&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Songjag&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://github-readme-stats.shion.dev/api?username=Songjag&theme=aura&hide_border=false&include_all_commits=true&count_private=true" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=Songjag&theme=aura&hide_border=false" width="49%"/>
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Songjag&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="60%"/>
 
 </div>
-
----
-
-[![](https://komarev.com/ghpvc/?username=Songjag&icon=1&color=6)](https://visitcount.itsvg.in)
 
 ---
 
