@@ -1,5 +1,16 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,10,15,25&height=180&section=header&text=LANQIU-Songjag&fontSize=60&fontColor=E6CCFF&animation=fadeIn&fontAlignY=35&desc=🔮%20Welcome%20to%20Songjag's%20stalls%20🔮&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,10,15,25&height=200&section=header&text=Songjag&fontSize=70&fontColor=E6CCFF&animation=fadeIn&fontAlignY=40&desc=🔮%20Welcome%20to%20Songjag's%20stalls%20🔮&descAlignY=60&descSize=18" width="100%"/>
+</div>
+
+<div align="center">
+
+**Songjag (Weita)** · Student Developer · Vietnam 🇻🇳
+
+[![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Songjag)
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1002018505601863730)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elysiabot301127@gmail.com)
+[![Website](https://img.shields.io/badge/Website-weita.org-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://weita.org)
+
 </div>
 
 ---
@@ -31,6 +42,7 @@ Xin chào tất cả mọi người!!
 me = Songjag()
 me.say_hi()
 ```
+
 ## Studying
 * Improving Python fundamentals & async programming
 * Rust basics, learned through small projects
@@ -42,7 +54,27 @@ me.say_hi()
 
 ## 💻 Tech Stack
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<div align="center">
+
+**Languages**
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Backend & Database**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
+
+**Tools**
+
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
 
 ---
 
@@ -61,18 +93,27 @@ me.say_hi()
 
 ## Projects
 
-*  **[Vidsight](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill)** – Multimodal YouTube analysis for AI agents: a Python toolkit & MCP server combining transcripts/STT with sampled frames
-*  **[CustomAiomysql](https://github.com/Songjag/CustomAiomysql)** – Async MySQL utilities, helpers built on aiomysql
-*  **[Video-Installer](https://github.com/Songjag/Video-Installer)** – Video downloading tool in Python
+<div align="center">
+
+[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Vidsight-YouTube-Analysis-Skill&theme=aura&hide_border=false)](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill)
+[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=CustomAiomysql&theme=aura&hide_border=false)](https://github.com/Songjag/CustomAiomysql)
+[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Video-Installer&theme=aura&hide_border=false)](https://github.com/Songjag/Video-Installer)
+
+</div>
+
 *  **Learning projects** – scripts & experiments from coursework and self-study
 
 ---
 
 ## 📊 GitHub Stats
 
+<div align="center">
+
 ![](https://github-readme-stats.shion.dev/api?username=Songjag&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Songjag&theme=aura&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Songjag&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+</div>
 
 ---
 
@@ -86,18 +127,6 @@ me.say_hi()
 * Games (Minecraft & others)
 * Food lover
 * Learning new tech
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.com/users/1002018505601863730)
-[![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Songjag)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:elysiabot301127@gmail.com)
-
-</div>
 
 ---
 
