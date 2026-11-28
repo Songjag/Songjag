@@ -6,8 +6,8 @@
 
 ## About Me
 
-Hi! I'm Songque — a **student developer** from **Vietnam 🇻🇳**, currently studying at the **University of Transport and Communications**.
-I enjoy building **Python-based applications**, especially Discord bots, databases, and automation tools.
+Hi! I'm Songjag (also known as Weita) — a **student developer** from **Vietnam 🇻🇳**, currently studying at the **University of Transport and Communications**.
+I'm still learning my way around code — mostly **Python** and **Rust** — and I like picking up new things through small projects and experiments.
 
 > *"Good morning. A new day should start with a lovely encounter."*
 
@@ -18,30 +18,31 @@ I enjoy building **Python-based applications**, especially Discord bots, databas
 ```python
 class Songjag:
     def __init__(self):
-        self.name = "Songjag/Nguyen Duc Nguyen"
+        self.name = "Songjag (Weita)"
         self.role = "Student Developer"
-        self.language = ["Python", "C/C++", "SQL"]
-        self.interests = ["Sql", "Bots", "Games"]
+        self.language = ["Python", "Rust", "C/C++", "SQL"]
+        self.interests = ["Learning new tech", "AI tools", "Games"]
     
     def say_hi(self):
         print("""
 Xin chào tất cả mọi người!!
         """)
 
-me = Developer()
+me = Songjag()
 me.say_hi()
 ```
 ## Studying
-* Discord bot  (slash commands, events, database-backed bots)
 * Improving Python fundamentals & async programming
+* Rust basics, learned through small projects
 * SQL & database design
+* AI tools & MCP, explored through the Vidsight project
 * Linux as daily development environment
 
 ---
 
 ## 💻 Tech Stack
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -49,7 +50,8 @@ me.say_hi()
 
 | Skill        | Level                 | Notes                   |
 | ------------ | --------------------- | ----------------------- |
-| Python       | Beginner–Intermediate | Bots, async, automation |
+| Python       | Beginner–Intermediate | Async, automation, small projects |
+| Rust         | Beginner              | Learning with small projects |
 | SQL / MySQL  | Beginner              | CRUD, schema design     |
 | C / C++      | Beginner              | University coursework   |
 | Git & GitHub | Basic                 | Version control         |
@@ -59,18 +61,10 @@ me.say_hi()
 
 ## Projects
 
-### Python & Discord
-
-*  **Discord Bot** – slash commands, events, database integration
-*  **Async MySQL utilities** – aiomysql helpers
-*  **Discord Rich Presence Manager**
-*  **Learning projects** – scripts & experiments
-
-### Tools
-
-* CLI utilities for automation
-* Video downloading tools
-* Simple database management scripts
+*  **[Vidsight](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill)** – Multimodal YouTube analysis for AI agents: a Python toolkit & MCP server combining transcripts/STT with sampled frames
+*  **[CustomAiomysql](https://github.com/Songjag/CustomAiomysql)** – Async MySQL utilities, helpers built on aiomysql
+*  **[Video-Installer](https://github.com/Songjag/Video-Installer)** – Video downloading tool in Python
+*  **Learning projects** – scripts & experiments from coursework and self-study
 
 ---
 
