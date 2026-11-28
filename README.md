@@ -136,6 +136,6 @@ me.say_hi()
 
 ### 💛 *Stay curious. Stay consistent. Stay kind.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,10,15,25&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,10,15,25&height=120&section=footer" width="100%" />
 
 </div>
