@@ -12,7 +12,7 @@
 [![Website](https://img.shields.io/badge/Website-weita.org-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://weita.org)
 
 ![Followers](https://img.shields.io/github/followers/Songjag?style=for-the-badge&logo=github&label=Followers&color=7C3AED)
-[![](https://komarev.com/ghpvc/?username=Songjag&icon=1&color=6&style=for-the-badge)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Songjag&label=Profile%20views&color=7c3aed&style=for-the-badge)](https://visitcount.itsvg.in)
 
 </div>
 
@@ -96,11 +96,11 @@ me.say_hi()
 
 <table>
 <tr>
-<td>[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Vidsight-YouTube-Analysis-Skill&theme=aura&hide_border=false)](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill)</td>
-<td>[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=CustomAiomysql&theme=aura&hide_border=false)](https://github.com/Songjag/CustomAiomysql)</td>
+<td><a href="https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Songjag&amp;repo=Vidsight-YouTube-Analysis-Skill&amp;theme=aura&amp;hide_border=false"/></a></td>
+<td><a href="https://github.com/Songjag/CustomAiomysql"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Songjag&amp;repo=CustomAiomysql&amp;theme=aura&amp;hide_border=false"/></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center">[![](https://github-readme-stats.shion.dev/api/pin/?username=Songjag&repo=Video-Installer&theme=aura&hide_border=false)](https://github.com/Songjag/Video-Installer)</td>
+<td colspan="2" align="center"><a href="https://github.com/Songjag/Video-Installer"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Songjag&amp;repo=Video-Installer&amp;theme=aura&amp;hide_border=false"/></a></td>
 </tr>
 </table>
 
