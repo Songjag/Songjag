@@ -100,7 +100,7 @@ me.say_hi()
 <td><a href="https://github.com/Songjag/CustomAiomysql"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Songjag&amp;repo=CustomAiomysql&amp;theme=aura&amp;hide_border=false"/></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="https://github.com/Songjag/Video-Installer"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Songjag&amp;repo=Video-Installer&amp;theme=aura&amp;hide_border=false"/></a></td>
+<td colspan="2" align="center"><a href="https://github.com/Songjag/DiscordRust"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Songjag&amp;repo=DiscordRust&amp;theme=aura&amp;hide_border=false"/></a></td>
 </tr>
 </table>
 
